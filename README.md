@@ -26,6 +26,7 @@ A list of all the Falcon BMS Tools Available
 - [LightningTools](https://github.com/lightningviper/lightningstools) - A Wide Range of Tools to Use with Falcon BMS
 - [BullsEyeHelper](https://github.com/JBoysen1/BullsEyeHelper) - Enter ownship and enemy by tapping the Bullseye chart. Or use the entry fields which brings up an in-app keyboard.
 - [CFG EDitor](https://github.com/AliRAZD/CFG-ConfiguratorV2)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 
 
